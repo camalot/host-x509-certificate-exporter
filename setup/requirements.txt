@@ -1,4 +1,4 @@
-prometheus_client~=0.26
+prometheus_client~=0.27
 pyyaml~=6.0
 python-dotenv~=1.2
 requests~=2.34
